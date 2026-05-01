@@ -20,7 +20,7 @@ STUN va WebRTC trafikini aniqlash, tahlil qilish va intellektni chiqarish uchun 
 ## O'rnatish
 
 ```bash
-git clone <repo>
+git clone https://github.com/nethunteruzx/stun_webrtc_analyzer.git
 cd stun_webrtc_analyzer
 pip install -r requirements.txt
 ```
@@ -86,7 +86,7 @@ Bu vosita faqat tarmoq tahlili va tadqiqot maqsadlarida. Ruxsatsiz tarmoq monito
 
 ## Aloqa
 
-Telegram: @cyberpunk_is  
+Telegram: https://t.me/cyberpunk_is  
 Instagram: instagram.com/cyberPunk_is  
 Aloqa admini: @cyberPunk_mix  
 Dzen: https://dzen.ru/cyberpunk_is  
